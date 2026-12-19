@@ -1,0 +1,6 @@
+flet
+flet-map
+flet-audio
+pillow
+mysql-connector-python
+geopy
